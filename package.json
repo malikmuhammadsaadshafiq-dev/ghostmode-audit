@@ -1,0 +1,51 @@
+{
+  "name": "ghostmode-audit",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "14.0.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lucide-react": "^0.300.0",
+    "zod": "^3.22.0",
+    "bullmq": "latest",
+    "ioredis": "latest",
+    "googleapis": "latest",
+    "jsonwebtoken": "latest",
+    "socket.io": "latest",
+    "pg": "latest",
+    "date-fns": "^3.0.0",
+    "@aws-sdk/client-comprehend": "latest",
+    "uuid": "latest",
+    "neo4j-driver": "latest",
+    "puppeteer": "latest",
+    "fuse.js": "latest",
+    "openai": "latest",
+    "twilio": "latest",
+    "imap-simple": "latest",
+    "mailparser": "latest",
+    "imapflow": "latest",
+    "@sendgrid/mail": "latest",
+    "@vercel/postgres": "latest",
+    "@aws-sdk/client-s3": "latest",
+    "@aws-sdk/s3-request-presigner": "latest",
+    "@aws-sdk/client-ses": "latest",
+    "@prisma/client": "latest",
+    "google-auth-library": "latest",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "tailwindcss": "^3.4.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32"
+  }
+}
